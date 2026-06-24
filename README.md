@@ -8,10 +8,10 @@ A full-stack machine learning application that predicts smart energy consumption
 * **Interactive UI**: Clean frontend dashboard to input metrics and visualize predicted energy consumption.
 
 ## 📁 Project Architecture
-* `backend/` - Server application serving the ML model API.
-* `model.pkl` - Serialized, trained machine learning model.
-* `smart_energy_nosql.json` - NoSQL data export containing historical energy records.
-* `index.html` & `script.js` - Client-side UI dashboard.
+* `backend/` - Server application directory.
+  * `app.py` - Main backend server API file.
+  * `train_model.py` - Python script used to train the machine learning model.
+  * `dataset.csv` - The raw CSV dataset used for training.
 
 ## 🛠️ Tech Stack
 * **Frontend:** HTML5, CSS3, JavaScript
@@ -44,9 +44,10 @@ pip install pandas numpy scikit-learn
 
 ### 3. Run the Application
 1. **Start the Backend Server**:
-   Navigate to your backend directory and run your server script:
+   Navigate to your backend directory and run your main server script:
    ```bash
    cd backend
+   python app.py
    ```
 2. **Launch the Frontend**:
    Open `index.html` directly in your web browser, or use the VS Code **Live Server** extension to launch the dashboard locally.
