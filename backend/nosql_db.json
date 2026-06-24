@@ -1,0 +1,121 @@
+{
+  "users": [
+    {
+      "id": "ec124071-eeca-4dab-9871-05f23f61f760",
+      "name": "Demo User",
+      "email": "user@example.com",
+      "password_hash": "scrypt:32768:8:1$S68Ubvr68TiJAzo1$c5fd5ec73306526a25b7206135f32edf8354d7cd808455848c310087ed79a855fe2c1b516f641d1a048423546c5d91305fcbb021bc1028b7cdbdada7dd592525",
+      "role": "user",
+      "joined_at": "2026-02-19"
+    },
+    {
+      "id": "67df670a-63d6-4b5a-842e-f14bc700d867",
+      "name": "Demo Admin",
+      "email": "admin@example.com",
+      "password_hash": "scrypt:32768:8:1$iwDLDo0t48xmqmCC$84ca426c5f48bc215d0165ef9fc3cc09b5356cf022e936016b8e2eb5c1dcafa73871b8c398136fbf720266c373e062e97c9ab37a697ca0cb82d5785e21504ce4",
+      "role": "admin",
+      "joined_at": "2026-02-19"
+    },
+    {
+      "id": "9232b936-ac05-42ed-bb13-b264a3e9accb",
+      "name": "rithika rithika",
+      "email": "rithika@gmail.com",
+      "password_hash": "scrypt:32768:8:1$qkiOiGqIZ0YSvI5l$c7c69d92bf8b34ca6fc5433eba314bf69b4ff63ff48df35dd1738ad5c5001089b69517a1a8630d985267025ab0b821f62fce72d830e5dfdc9c582ea9f5c3b303",
+      "role": "user",
+      "joined_at": "2026-02-20"
+    }
+  ],
+  "sessions": [
+    {
+      "token": "8c444494-b999-49af-876b-d6c2ad6c2875",
+      "user_id": "9232b936-ac05-42ed-bb13-b264a3e9accb",
+      "created_at": "2026-02-20T08:02:12.529524+00:00"
+    }
+  ],
+  "predictions": [
+    {
+      "id": "8d55799f-c8ea-4326-9049-d2995ed5365a",
+      "user_id": "9232b936-ac05-42ed-bb13-b264a3e9accb",
+      "hour": 12,
+      "day": 15,
+      "month": 6,
+      "weekday": 3,
+      "prediction": 0.762,
+      "actual_consumption": null,
+      "bookmarked": false,
+      "created_at": "2026-02-20T08:02:19.843192+00:00"
+    },
+    {
+      "id": "e6c454c5-b2fa-4712-95c2-93f3c62f56b1",
+      "user_id": "9232b936-ac05-42ed-bb13-b264a3e9accb",
+      "hour": 17,
+      "day": 5,
+      "month": 5,
+      "weekday": 4,
+      "prediction": 0.775,
+      "actual_consumption": null,
+      "bookmarked": false,
+      "created_at": "2026-02-20T08:02:43.635425+00:00"
+    },
+    {
+      "id": "3ff87db6-e7e6-4dc0-8b23-c1ef19d58142",
+      "user_id": "9232b936-ac05-42ed-bb13-b264a3e9accb",
+      "hour": 17,
+      "day": 5,
+      "month": 5,
+      "weekday": 4,
+      "prediction": 0.775,
+      "actual_consumption": null,
+      "bookmarked": false,
+      "created_at": "2026-02-20T08:02:46.004287+00:00"
+    },
+    {
+      "id": "6e9e1e2f-4daf-418f-adb1-9277089a4f2c",
+      "user_id": "9232b936-ac05-42ed-bb13-b264a3e9accb",
+      "hour": 17,
+      "day": 5,
+      "month": 5,
+      "weekday": 4,
+      "prediction": 0.775,
+      "actual_consumption": null,
+      "bookmarked": false,
+      "created_at": "2026-02-20T08:02:47.117160+00:00"
+    },
+    {
+      "id": "741b3eb1-4f65-4b48-8f21-cfe8fc632b42",
+      "user_id": "9232b936-ac05-42ed-bb13-b264a3e9accb",
+      "hour": 17,
+      "day": 5,
+      "month": 5,
+      "weekday": 4,
+      "prediction": 0.775,
+      "actual_consumption": null,
+      "bookmarked": false,
+      "created_at": "2026-02-20T08:02:47.520738+00:00"
+    },
+    {
+      "id": "02c2a804-07ff-4384-9d98-bd09c738a9ee",
+      "user_id": "9232b936-ac05-42ed-bb13-b264a3e9accb",
+      "hour": 17,
+      "day": 5,
+      "month": 5,
+      "weekday": 4,
+      "prediction": 0.775,
+      "actual_consumption": null,
+      "bookmarked": false,
+      "created_at": "2026-02-20T08:02:48.077200+00:00"
+    },
+    {
+      "id": "9f7739a7-28da-43df-a9fe-0c1048a3dd2e",
+      "user_id": "9232b936-ac05-42ed-bb13-b264a3e9accb",
+      "hour": 17,
+      "day": 5,
+      "month": 5,
+      "weekday": 4,
+      "prediction": 0.775,
+      "actual_consumption": null,
+      "bookmarked": false,
+      "created_at": "2026-02-20T08:02:48.564511+00:00"
+    }
+  ]
+}
